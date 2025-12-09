@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Flaticon SVG Downloader",
+    "version": "1.0",
+    "description": "Download SVG icons from Flaticon.",
+    "permissions": ["activeTab", "scripting"],
+    "action": {
+      "default_popup": "popup.html",
+      "default_title": "Download SVG"
+    }
+  }
+  
